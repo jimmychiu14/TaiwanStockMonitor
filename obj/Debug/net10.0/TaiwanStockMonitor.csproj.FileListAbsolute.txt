@@ -1,0 +1,14 @@
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/bin/Debug/net10.0/TaiwanStockMonitor
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/bin/Debug/net10.0/TaiwanStockMonitor.deps.json
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/bin/Debug/net10.0/TaiwanStockMonitor.runtimeconfig.json
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/bin/Debug/net10.0/TaiwanStockMonitor.dll
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/bin/Debug/net10.0/TaiwanStockMonitor.pdb
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/obj/Debug/net10.0/TaiwanStockMonitor.GeneratedMSBuildEditorConfig.editorconfig
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/obj/Debug/net10.0/TaiwanStockMonitor.AssemblyInfoInputs.cache
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/obj/Debug/net10.0/TaiwanStockMonitor.AssemblyInfo.cs
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/obj/Debug/net10.0/TaiwanStockMonitor.csproj.CoreCompileInputs.cache
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/obj/Debug/net10.0/TaiwanStockMonitor.dll
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/obj/Debug/net10.0/refint/TaiwanStockMonitor.dll
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/obj/Debug/net10.0/TaiwanStockMonitor.pdb
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/obj/Debug/net10.0/TaiwanStockMonitor.genruntimeconfig.cache
+/home/jimmyc/.openclaw/workspace/TaiwanStockMonitor/obj/Debug/net10.0/ref/TaiwanStockMonitor.dll
